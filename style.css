@@ -261,7 +261,7 @@ body {
   flex-direction: column;
   justify-content: center;
   overflow: hidden;
-  background-color: #eff8e2;
+  background-color: #fef2f6;
 }
 
 .content {
@@ -468,7 +468,7 @@ body {
 
 .masonry {
   display: grid;
-  grid-template-columns: repeat(1, minmax(100px,1fr));
+  grid-template-columns: repeat(1, minmax(100px, 1fr));
   grid-gap: 10px;
   grid-auto-rows: 0;
 }
